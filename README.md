@@ -111,3 +111,24 @@ __Conclusion
        Prim’s Algorithm provides an efficient way to construct a Minimum Spanning Tree with the minimum possible total edge weight while connecting all vertices               without forming cycles. It is useful in applications such as network design, road connections, computer networks, and communication systems. With a min-heap            implementation, its time complexity is O(E log V), making it suitable for large graphs.
 
 
+##practical_10
+___Summary
+        Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It selects edges in             increasing order of weight and adds them without forming cycles. It continues until all vertices are connected with minimum total cost.
+____Conclusion
+        Kruskal's Algorithm is an efficient method for finding the Minimum Spanning Tree. It helps connect all vertices with the minimum possible cost without             creating cycles. It is widely used in network design, road construction, and communication systems.
+
+
+##practical_11
+_____Summary
+        Floyd-Warshall Algorithm is a dynamic programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. It checks           all possible intermediate vertices and updates the shortest distances between every pair of vertices. It can handle both positive and negative edge                weights, but it does not support negative weight cycles.
+______Conclusion
+        Floyd-Warshall Algorithm is an efficient method for finding shortest paths between all pairs of vertices in a graph. It is useful in network routing,              transportation systems, and pathfinding applications.
+
+
+##practical_12
+
+______Summary
+        The Travelling Salesman Problem (TSP) is an optimization problem in which a salesman must visit every city exactly once and return to the starting city.           The main objective is to find the shortest possible route with minimum total travel cost or distance.
+        
+______Conclusion
+        The Travelling Salesman Problem is an important optimization problem used to find the shortest and most efficient route. It is widely used in                      transportation, delivery services, logistics, and route planning to reduce travel time and cost.
